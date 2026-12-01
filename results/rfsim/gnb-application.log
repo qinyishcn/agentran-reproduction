@@ -1,0 +1,39 @@
+2026-12-01T08:21:17.832769675Z 1550.401316 [UTIL]   W mlockall() failed: 1, Operation not permitted
+2026-12-01T08:21:18.839247405Z 1551.407781 [NR_MAC] I Lua UL scheduler loaded from '/opt/oai-gnb/scripts/pf_ul_pipe_logger.lua'
+2026-12-01T08:21:18.839635595Z 1551.408193 [NR_MAC] I Lua DL scheduler loaded from '/opt/oai-gnb/scripts/pf_dl_pipe_logger.lua'
+2026-12-01T08:21:27.599533138Z 1560.168066 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:28.100192250Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:31.033780332Z 1563.602294 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:31.534127388Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:21:33.229316135Z 1565.797831 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:33.730091575Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:35.460258424Z 1568.028719 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:35.960784432Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:21:37.545816740Z 1570.114325 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:38.046414892Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:39.791219829Z 1572.359695 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:40.291655961Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:21:42.110216111Z 1574.678670 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:42.610830306Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:44.391383531Z 1576.959881 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:44.891766255Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:21:46.741659507Z 1579.310115 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:47.242447749Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:49.147779196Z 1581.716319 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:49.648359137Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:21:51.561159189Z 1584.129679 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:52.061876491Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:53.995592701Z 1586.564092 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:54.495767078Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:21:56.402619755Z 1588.971125 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:21:56.903275282Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:21:58.807242949Z 1591.375738 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:21:59.307822036Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:22:01.186671382Z 1593.755169 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:22:01.687340883Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:22:03.600170620Z 1596.168591 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:22:04.100634912Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps
+2026-12-01T08:22:05.955124824Z 1598.523573 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:22:06.455655186Z INFO:__main__:Updated scheduler config: FWA=3 Mbps, MTC=3 Mbps
+2026-12-01T08:22:08.387248718Z 1600.955515 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:22:08.887441207Z INFO:__main__:Updated scheduler config: FWA=1 Mbps, MTC=1 Mbps

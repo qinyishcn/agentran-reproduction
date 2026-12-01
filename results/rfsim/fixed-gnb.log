@@ -1,0 +1,7 @@
+2026-12-01T08:23:28.256634418Z 1680.825104 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=100 Mbps, mtc_max_throughput=100 Mbps
+2026-12-01T08:23:36.259466715Z 1688.827882 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:23:47.947530106Z 1700.515975 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:23:59.637593747Z 1712.206082 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps
+2026-12-01T08:24:11.325912577Z 1723.894263 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:24:23.013475983Z 1735.581998 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=1 Mbps, mtc_max_throughput=1 Mbps
+2026-12-01T08:24:34.702972984Z 1747.271517 [NR_MAC] I Lua DL scheduler config: fwa_max_throughput=3 Mbps, mtc_max_throughput=3 Mbps

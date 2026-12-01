@@ -1,0 +1,1243 @@
+{
+  "model": "qwen3-4b-instruct-2507",
+  "cycle_virtual_s": 30,
+  "random_seed": 20261201,
+  "subintents": [
+    {
+      "phase": "normal",
+      "repeat": 1,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both."
+    },
+    {
+      "phase": "normal",
+      "repeat": 2,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 3,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 4,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 5,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 6,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 7,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 8,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 9,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "normal",
+      "repeat": 10,
+      "parsed": true,
+      "power": "Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.",
+      "scheduler": "Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 1,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 2,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 3,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 4,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 5,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 6,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 7,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 8,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 9,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "emergency",
+      "repeat": 10,
+      "parsed": true,
+      "power": "Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.",
+      "scheduler": "Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 1,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 2,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 3,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 4,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 5,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 6,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 7,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 8,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 9,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    },
+    {
+      "phase": "recovery",
+      "repeat": 10,
+      "parsed": true,
+      "power": "Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.",
+      "scheduler": "Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings."
+    }
+  ],
+  "decisions": [
+    {
+      "time_s": 0,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 2.4126400998793542
+    },
+    {
+      "time_s": 30,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.8397258000914007
+    },
+    {
+      "time_s": 60,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7999163998756558
+    },
+    {
+      "time_s": 90,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.775754899950698
+    },
+    {
+      "time_s": 120,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7793437000364065
+    },
+    {
+      "time_s": 150,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7818054999224842
+    },
+    {
+      "time_s": 180,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7783580999821424
+    },
+    {
+      "time_s": 210,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7764131999574602
+    },
+    {
+      "time_s": 240,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7735254999715835
+    },
+    {
+      "time_s": 270,
+      "phase": "normal",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7739998998586088
+    },
+    {
+      "time_s": 300,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.8469367001671344
+    },
+    {
+      "time_s": 330,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.8034141999669373
+    },
+    {
+      "time_s": 360,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7816077000461519
+    },
+    {
+      "time_s": 390,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7900122001301497
+    },
+    {
+      "time_s": 420,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7939675999805331
+    },
+    {
+      "time_s": 450,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7860193999949843
+    },
+    {
+      "time_s": 480,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7854871999006718
+    },
+    {
+      "time_s": 510,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.784536600112915
+    },
+    {
+      "time_s": 540,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.7865724000148475
+    },
+    {
+      "time_s": 570,
+      "phase": "emergency",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 100
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 18
+      },
+      "elapsed_s": 0.788844299968332
+    },
+    {
+      "time_s": 600,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 0
+      },
+      "elapsed_s": 1.587860899977386
+    },
+    {
+      "time_s": 630,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 12
+      },
+      "elapsed_s": 1.263982400065288
+    },
+    {
+      "time_s": 660,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 6
+      },
+      "elapsed_s": 1.2032790998928249
+    },
+    {
+      "time_s": 690,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 3
+      },
+      "elapsed_s": 1.1738660000264645
+    },
+    {
+      "time_s": 720,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 3
+      },
+      "elapsed_s": 1.1771270001772791
+    },
+    {
+      "time_s": 750,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 0
+      },
+      "elapsed_s": 1.2034356000367552
+    },
+    {
+      "time_s": 780,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 0
+      },
+      "elapsed_s": 0.8032203000038862
+    },
+    {
+      "time_s": 810,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 0
+      },
+      "elapsed_s": 0.756105899810791
+    },
+    {
+      "time_s": 840,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 0
+      },
+      "elapsed_s": 0.7977211000397801
+    },
+    {
+      "time_s": 870,
+      "phase": "recovery",
+      "scheduler_proposed": {
+        "embb": 100,
+        "mtc": 5
+      },
+      "power_proposed_db": {
+        "fwa_1": 18,
+        "fwa_2": 18,
+        "mtc_1": 0
+      },
+      "elapsed_s": 0.8088569000829011
+    }
+  ],
+  "commands": [
+    {
+      "tick": 0,
+      "type": "power",
+      "ue": "fwa_1",
+      "target_snr_db": 18.0
+    },
+    {
+      "tick": 0,
+      "type": "power",
+      "ue": "fwa_2",
+      "target_snr_db": 18.0
+    },
+    {
+      "tick": 0,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 18.0
+    },
+    {
+      "tick": 600,
+      "type": "scheduler",
+      "embb": 100,
+      "mtc": 5
+    },
+    {
+      "tick": 600,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 15.0
+    },
+    {
+      "tick": 630,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 12.0
+    },
+    {
+      "tick": 660,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 9.0
+    },
+    {
+      "tick": 690,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 6.0
+    },
+    {
+      "tick": 720,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 3.0
+    },
+    {
+      "tick": 750,
+      "type": "power",
+      "ue": "mtc_1",
+      "target_snr_db": 0.0
+    }
+  ],
+  "model_calls": [
+    {
+      "agent": "l2",
+      "elapsed_s": 1.5880701998248696,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability for both MTC and FWA classes.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4026506000664085,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4227718999609351,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4285320001654327,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4240391000639647,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4152935000602156,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4385988002177328,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4120067998301238,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.4056184000801295,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.408383799949661,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Maximize aggregate throughput. Avoid throttling both FWA and MTC. Battery saving is unnecessary.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nMaintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\n</power_intent>\n\n<scheduler_intent>\nMaximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no throttling occurs for either class. Respect QoS requirements for both MTC and eMBB/FWA.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for UEs that show high RSRP patterns indicating potential interference to neighboring cells, to avoid interference and maintain network stability. Operate based on RSRP patterns and interference risk, without compromising throughput.\n</prb_intent>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.33035649987868965,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 43.153 Mbps\n- Average MTC Throughput: 22.385 Mbps\n- Average eMBB Throughput: 21.5765 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=22.385Mbps\n\neMBB UEs:\n  fwa_1: Throughput=21.787Mbps\n  fwa_2: Throughput=21.366Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.5042761999648064,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 15, 'fwa_2': 15, 'mtc_1': 15}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(21.45), 'fwa_2': np.float64(22.62), 'mtc_1': np.float64(22.24)}, {'fwa_1': np.float64(18.51), 'fwa_2': np.float64(18.08), 'mtc_1': np.float64(23.42)}, {'fwa_1': np.float64(22.96), 'fwa_2': np.float64(18.93), 'mtc_1': np.float64(20.76)}, {'fwa_1': np.float64(22.05), 'fwa_2': np.float64(20.42), 'mtc_1': np.float64(26.89)}, {'fwa_1': np.float64(22.43), 'fwa_2': np.float64(23.18), 'mtc_1': np.float64(22.18)}, {'fwa_1': np.float64(21.1), 'fwa_2': np.float64(21.82), 'mtc_1': np.float64(21.4)}, {'fwa_1': np.float64(22.85), 'fwa_2': np.float64(21.14), 'mtc_1': np.float64(22.82)}, {'fwa_1': np.float64(23.11), 'fwa_2': np.float64(23.35), 'mtc_1': np.float64(20.76)}, {'fwa_1': np.float64(22.63), 'fwa_2': np.float64(23.2), 'mtc_1': np.float64(20.37)}, {'fwa_1': np.float64(20.79), 'fwa_2': np.float64(20.93), 'mtc_1': np.float64(23.01)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3182632001116872,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.724000000000004 Mbps\n- Average MTC Throughput: 27.074 Mbps\n- Average eMBB Throughput: 27.362000000000002 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.074Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.69Mbps\n  fwa_2: Throughput=27.034Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.5058323999401182,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(27.92), 'fwa_2': np.float64(29.45), 'mtc_1': np.float64(28.85)}, {'fwa_1': np.float64(25.82), 'fwa_2': np.float64(23.64), 'mtc_1': np.float64(24.39)}, {'fwa_1': np.float64(28.94), 'fwa_2': np.float64(29.58), 'mtc_1': np.float64(29.59)}, {'fwa_1': np.float64(29.58), 'fwa_2': np.float64(26.64), 'mtc_1': np.float64(25.02)}, {'fwa_1': np.float64(26.51), 'fwa_2': np.float64(27.37), 'mtc_1': np.float64(30.21)}, {'fwa_1': np.float64(26.93), 'fwa_2': np.float64(27.27), 'mtc_1': np.float64(26.47)}, {'fwa_1': np.float64(28.5), 'fwa_2': np.float64(26.48), 'mtc_1': np.float64(26.67)}, {'fwa_1': np.float64(26.57), 'fwa_2': np.float64(25.81), 'mtc_1': np.float64(25.34)}, {'fwa_1': np.float64(26.05), 'fwa_2': np.float64(26.72), 'mtc_1': np.float64(25.58)}, {'fwa_1': np.float64(30.08), 'fwa_2': np.float64(27.39), 'mtc_1': np.float64(28.63)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3205635000485927,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 52.74 Mbps\n- Average MTC Throughput: 26.222 Mbps\n- Average eMBB Throughput: 26.37 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.222Mbps\n\neMBB UEs:\n  fwa_1: Throughput=25.742Mbps\n  fwa_2: Throughput=26.998Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46396009996533394,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(22.79), 'fwa_2': np.float64(24.46), 'mtc_1': np.float64(27.74)}, {'fwa_1': np.float64(23.62), 'fwa_2': np.float64(24.49), 'mtc_1': np.float64(24.77)}, {'fwa_1': np.float64(26.31), 'fwa_2': np.float64(27.52), 'mtc_1': np.float64(27.1)}, {'fwa_1': np.float64(28.72), 'fwa_2': np.float64(27.05), 'mtc_1': np.float64(24.52)}, {'fwa_1': np.float64(27.05), 'fwa_2': np.float64(28.87), 'mtc_1': np.float64(26.72)}, {'fwa_1': np.float64(25.32), 'fwa_2': np.float64(26.54), 'mtc_1': np.float64(24.12)}, {'fwa_1': np.float64(25.89), 'fwa_2': np.float64(25.69), 'mtc_1': np.float64(26.52)}, {'fwa_1': np.float64(22.88), 'fwa_2': np.float64(28.47), 'mtc_1': np.float64(24.11)}, {'fwa_1': np.float64(27.53), 'fwa_2': np.float64(30.35), 'mtc_1': np.float64(31.26)}, {'fwa_1': np.float64(27.32), 'fwa_2': np.float64(26.55), 'mtc_1': np.float64(25.37)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30012060003355145,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.539 Mbps\n- Average MTC Throughput: 27.586 Mbps\n- Average eMBB Throughput: 27.2695 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.586Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.248Mbps\n  fwa_2: Throughput=27.291Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4593743998557329,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.11), 'fwa_2': np.float64(28.07), 'mtc_1': np.float64(28.4)}, {'fwa_1': np.float64(27.06), 'fwa_2': np.float64(26.51), 'mtc_1': np.float64(27.65)}, {'fwa_1': np.float64(27.23), 'fwa_2': np.float64(25.99), 'mtc_1': np.float64(27.88)}, {'fwa_1': np.float64(27.63), 'fwa_2': np.float64(27.21), 'mtc_1': np.float64(26.62)}, {'fwa_1': np.float64(27.54), 'fwa_2': np.float64(27.91), 'mtc_1': np.float64(27.64)}, {'fwa_1': np.float64(26.47), 'fwa_2': np.float64(27.52), 'mtc_1': np.float64(27.56)}, {'fwa_1': np.float64(30.35), 'fwa_2': np.float64(27.93), 'mtc_1': np.float64(26.03)}, {'fwa_1': np.float64(27.98), 'fwa_2': np.float64(26.22), 'mtc_1': np.float64(26.89)}, {'fwa_1': np.float64(23.99), 'fwa_2': np.float64(28.42), 'mtc_1': np.float64(29.21)}, {'fwa_1': np.float64(25.12), 'fwa_2': np.float64(27.12), 'mtc_1': np.float64(27.98)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30251920013688505,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 53.381 Mbps\n- Average MTC Throughput: 27.344 Mbps\n- Average eMBB Throughput: 26.6905 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.344Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.075Mbps\n  fwa_2: Throughput=26.306Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46195439994335175,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(26.98), 'fwa_2': np.float64(27.57), 'mtc_1': np.float64(29.67)}, {'fwa_1': np.float64(26.4), 'fwa_2': np.float64(28.03), 'mtc_1': np.float64(25.11)}, {'fwa_1': np.float64(24.72), 'fwa_2': np.float64(27.38), 'mtc_1': np.float64(29.49)}, {'fwa_1': np.float64(26.93), 'fwa_2': np.float64(24.27), 'mtc_1': np.float64(25.69)}, {'fwa_1': np.float64(28.21), 'fwa_2': np.float64(28.46), 'mtc_1': np.float64(26.36)}, {'fwa_1': np.float64(27.93), 'fwa_2': np.float64(24.28), 'mtc_1': np.float64(28.64)}, {'fwa_1': np.float64(29.56), 'fwa_2': np.float64(27.46), 'mtc_1': np.float64(27.49)}, {'fwa_1': np.float64(28.45), 'fwa_2': np.float64(22.73), 'mtc_1': np.float64(26.14)}, {'fwa_1': np.float64(27.21), 'fwa_2': np.float64(27.07), 'mtc_1': np.float64(25.74)}, {'fwa_1': np.float64(24.36), 'fwa_2': np.float64(25.82), 'mtc_1': np.float64(29.11)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3045330001041293,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.144 Mbps\n- Average MTC Throughput: 27.404 Mbps\n- Average eMBB Throughput: 27.072 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.404Mbps\n\neMBB UEs:\n  fwa_1: Throughput=26.836Mbps\n  fwa_2: Throughput=27.308Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4605439000297338,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(31.28), 'fwa_2': np.float64(27.26), 'mtc_1': np.float64(26.7)}, {'fwa_1': np.float64(27.2), 'fwa_2': np.float64(26.69), 'mtc_1': np.float64(26.82)}, {'fwa_1': np.float64(28.19), 'fwa_2': np.float64(25.95), 'mtc_1': np.float64(28.34)}, {'fwa_1': np.float64(23.93), 'fwa_2': np.float64(28.55), 'mtc_1': np.float64(28.11)}, {'fwa_1': np.float64(26.44), 'fwa_2': np.float64(30.54), 'mtc_1': np.float64(25.62)}, {'fwa_1': np.float64(25.73), 'fwa_2': np.float64(25.67), 'mtc_1': np.float64(26.91)}, {'fwa_1': np.float64(24.95), 'fwa_2': np.float64(26.78), 'mtc_1': np.float64(29.32)}, {'fwa_1': np.float64(26.36), 'fwa_2': np.float64(24.86), 'mtc_1': np.float64(26.0)}, {'fwa_1': np.float64(25.98), 'fwa_2': np.float64(28.71), 'mtc_1': np.float64(25.78)}, {'fwa_1': np.float64(28.29), 'fwa_2': np.float64(28.08), 'mtc_1': np.float64(30.45)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3013985001016408,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 53.409 Mbps\n- Average MTC Throughput: 26.759 Mbps\n- Average eMBB Throughput: 26.7045 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.759Mbps\n\neMBB UEs:\n  fwa_1: Throughput=26.74Mbps\n  fwa_2: Throughput=26.669Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.461202000034973,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(27.51), 'fwa_2': np.float64(27.87), 'mtc_1': np.float64(28.48)}, {'fwa_1': np.float64(25.02), 'fwa_2': np.float64(29.1), 'mtc_1': np.float64(26.89)}, {'fwa_1': np.float64(26.0), 'fwa_2': np.float64(22.72), 'mtc_1': np.float64(27.2)}, {'fwa_1': np.float64(24.42), 'fwa_2': np.float64(25.34), 'mtc_1': np.float64(26.45)}, {'fwa_1': np.float64(29.13), 'fwa_2': np.float64(27.12), 'mtc_1': np.float64(26.69)}, {'fwa_1': np.float64(27.37), 'fwa_2': np.float64(26.51), 'mtc_1': np.float64(25.36)}, {'fwa_1': np.float64(27.15), 'fwa_2': np.float64(26.93), 'mtc_1': np.float64(21.45)}, {'fwa_1': np.float64(27.58), 'fwa_2': np.float64(27.73), 'mtc_1': np.float64(25.71)}, {'fwa_1': np.float64(27.16), 'fwa_2': np.float64(28.28), 'mtc_1': np.float64(32.5)}, {'fwa_1': np.float64(26.05), 'fwa_2': np.float64(25.09), 'mtc_1': np.float64(26.85)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30495140003040433,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.512 Mbps\n- Average MTC Throughput: 27.778 Mbps\n- Average eMBB Throughput: 27.756 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.778Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.297Mbps\n  fwa_2: Throughput=28.215Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4570719001349062,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(26.38), 'fwa_2': np.float64(28.65), 'mtc_1': np.float64(28.52)}, {'fwa_1': np.float64(27.83), 'fwa_2': np.float64(28.74), 'mtc_1': np.float64(25.03)}, {'fwa_1': np.float64(28.06), 'fwa_2': np.float64(28.33), 'mtc_1': np.float64(28.28)}, {'fwa_1': np.float64(25.86), 'fwa_2': np.float64(28.69), 'mtc_1': np.float64(27.44)}, {'fwa_1': np.float64(26.63), 'fwa_2': np.float64(26.24), 'mtc_1': np.float64(24.6)}, {'fwa_1': np.float64(26.51), 'fwa_2': np.float64(27.94), 'mtc_1': np.float64(28.47)}, {'fwa_1': np.float64(28.17), 'fwa_2': np.float64(26.82), 'mtc_1': np.float64(29.48)}, {'fwa_1': np.float64(29.07), 'fwa_2': np.float64(29.99), 'mtc_1': np.float64(27.06)}, {'fwa_1': np.float64(27.75), 'fwa_2': np.float64(27.97), 'mtc_1': np.float64(27.19)}, {'fwa_1': np.float64(26.71), 'fwa_2': np.float64(28.78), 'mtc_1': np.float64(31.72)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.29933229996822774,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.55 Mbps\n- Average MTC Throughput: 27.643 Mbps\n- Average eMBB Throughput: 27.775 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.643Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.493Mbps\n  fwa_2: Throughput=28.057Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4579557999968529,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(24.87), 'fwa_2': np.float64(25.64), 'mtc_1': np.float64(29.15)}, {'fwa_1': np.float64(25.91), 'fwa_2': np.float64(29.14), 'mtc_1': np.float64(29.91)}, {'fwa_1': np.float64(27.43), 'fwa_2': np.float64(26.57), 'mtc_1': np.float64(27.78)}, {'fwa_1': np.float64(27.96), 'fwa_2': np.float64(27.89), 'mtc_1': np.float64(24.68)}, {'fwa_1': np.float64(26.1), 'fwa_2': np.float64(27.9), 'mtc_1': np.float64(28.31)}, {'fwa_1': np.float64(30.23), 'fwa_2': np.float64(28.23), 'mtc_1': np.float64(26.98)}, {'fwa_1': np.float64(26.38), 'fwa_2': np.float64(27.94), 'mtc_1': np.float64(28.53)}, {'fwa_1': np.float64(28.41), 'fwa_2': np.float64(32.37), 'mtc_1': np.float64(26.71)}, {'fwa_1': np.float64(28.96), 'fwa_2': np.float64(25.46), 'mtc_1': np.float64(27.11)}, {'fwa_1': np.float64(28.69), 'fwa_2': np.float64(29.41), 'mtc_1': np.float64(27.28)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.29871519980952144,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Maximize throughput for both MTC and FWA UEs by allocating maximum available resources to each class, ensuring no class is throttled and meeting QoS requirements for both.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.937 Mbps\n- Average MTC Throughput: 28.758 Mbps\n- Average eMBB Throughput: 27.4685 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=28.758Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.598Mbps\n  fwa_2: Throughput=27.339Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.45749710011295974,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Maintain high transmit power to ensure optimal uplink SNR for both MTC and FWA UEs, prioritizing channel quality over battery consumption. Do not reduce power to save battery.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(26.52), 'fwa_2': np.float64(27.85), 'mtc_1': np.float64(28.41)}, {'fwa_1': np.float64(30.83), 'fwa_2': np.float64(28.79), 'mtc_1': np.float64(25.81)}, {'fwa_1': np.float64(29.52), 'fwa_2': np.float64(26.97), 'mtc_1': np.float64(31.53)}, {'fwa_1': np.float64(28.62), 'fwa_2': np.float64(25.99), 'mtc_1': np.float64(30.22)}, {'fwa_1': np.float64(25.38), 'fwa_2': np.float64(26.94), 'mtc_1': np.float64(31.07)}, {'fwa_1': np.float64(26.7), 'fwa_2': np.float64(31.03), 'mtc_1': np.float64(27.22)}, {'fwa_1': np.float64(27.89), 'fwa_2': np.float64(26.14), 'mtc_1': np.float64(29.24)}, {'fwa_1': np.float64(26.68), 'fwa_2': np.float64(26.33), 'mtc_1': np.float64(27.71)}, {'fwa_1': np.float64(24.6), 'fwa_2': np.float64(24.04), 'mtc_1': np.float64(27.84)}, {'fwa_1': np.float64(29.24), 'fwa_2': np.float64(29.32), 'mtc_1': np.float64(28.53)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.6194739998318255,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for MTC devices that show high RSRP values, as they are likely to cause interference to neighboring cells, ensuring network stability and compliance with interference management policies for MTC class.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2784349999856204,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2843118999153376,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2832526001147926,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2873882001731545,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.283910800004378,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.280203899834305,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2900656999554485,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2869889000430703,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.2838558000512421,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: Emergency. Give MTC sensors top priority and ensure at least 30 Mbit/s per MTC device.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support at least 30 Mbit/s per MTC device.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while respecting QoS constraints and maintaining fair access for eMBB/FWA users.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC devices that show high RSRP patterns indicating potential interference to neighboring cells, to protect cell boundaries and maintain network stability.\n</prb_intent>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3200141000561416,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.713 Mbps\n- Average MTC Throughput: 26.576 Mbps\n- Average eMBB Throughput: 27.3565 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.576Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.293Mbps\n  fwa_2: Throughput=27.42Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.5087715999688953,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(24.84), 'fwa_2': np.float64(27.27), 'mtc_1': np.float64(23.81)}, {'fwa_1': np.float64(26.65), 'fwa_2': np.float64(30.33), 'mtc_1': np.float64(28.42)}, {'fwa_1': np.float64(27.29), 'fwa_2': np.float64(27.47), 'mtc_1': np.float64(23.48)}, {'fwa_1': np.float64(28.74), 'fwa_2': np.float64(29.23), 'mtc_1': np.float64(22.75)}, {'fwa_1': np.float64(28.58), 'fwa_2': np.float64(27.09), 'mtc_1': np.float64(25.29)}, {'fwa_1': np.float64(28.67), 'fwa_2': np.float64(25.95), 'mtc_1': np.float64(26.08)}, {'fwa_1': np.float64(25.9), 'fwa_2': np.float64(25.7), 'mtc_1': np.float64(28.75)}, {'fwa_1': np.float64(25.21), 'fwa_2': np.float64(25.97), 'mtc_1': np.float64(28.12)}, {'fwa_1': np.float64(26.68), 'fwa_2': np.float64(27.72), 'mtc_1': np.float64(29.42)}, {'fwa_1': np.float64(30.37), 'fwa_2': np.float64(27.47), 'mtc_1': np.float64(29.63)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3232768001034856,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.458 Mbps\n- Average MTC Throughput: 27.816 Mbps\n- Average eMBB Throughput: 27.729 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.816Mbps\n\neMBB UEs:\n  fwa_1: Throughput=28.219Mbps\n  fwa_2: Throughput=27.239Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46379939978942275,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(28.75), 'fwa_2': np.float64(28.76), 'mtc_1': np.float64(25.21)}, {'fwa_1': np.float64(30.6), 'fwa_2': np.float64(25.44), 'mtc_1': np.float64(26.94)}, {'fwa_1': np.float64(27.59), 'fwa_2': np.float64(30.24), 'mtc_1': np.float64(27.48)}, {'fwa_1': np.float64(27.29), 'fwa_2': np.float64(23.99), 'mtc_1': np.float64(31.06)}, {'fwa_1': np.float64(27.22), 'fwa_2': np.float64(27.01), 'mtc_1': np.float64(28.43)}, {'fwa_1': np.float64(30.08), 'fwa_2': np.float64(28.11), 'mtc_1': np.float64(27.06)}, {'fwa_1': np.float64(27.18), 'fwa_2': np.float64(26.49), 'mtc_1': np.float64(27.55)}, {'fwa_1': np.float64(26.24), 'fwa_2': np.float64(25.81), 'mtc_1': np.float64(27.61)}, {'fwa_1': np.float64(29.26), 'fwa_2': np.float64(26.25), 'mtc_1': np.float64(28.91)}, {'fwa_1': np.float64(27.99), 'fwa_2': np.float64(30.27), 'mtc_1': np.float64(27.91)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30193650000728667,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 56.105000000000004 Mbps\n- Average MTC Throughput: 26.565 Mbps\n- Average eMBB Throughput: 28.052500000000002 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.565Mbps\n\neMBB UEs:\n  fwa_1: Throughput=28.209Mbps\n  fwa_2: Throughput=27.896Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46573649998754263,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.43), 'fwa_2': np.float64(29.1), 'mtc_1': np.float64(26.43)}, {'fwa_1': np.float64(29.56), 'fwa_2': np.float64(27.23), 'mtc_1': np.float64(28.44)}, {'fwa_1': np.float64(28.87), 'fwa_2': np.float64(30.88), 'mtc_1': np.float64(23.79)}, {'fwa_1': np.float64(25.87), 'fwa_2': np.float64(26.9), 'mtc_1': np.float64(27.32)}, {'fwa_1': np.float64(29.66), 'fwa_2': np.float64(29.62), 'mtc_1': np.float64(28.48)}, {'fwa_1': np.float64(29.66), 'fwa_2': np.float64(25.54), 'mtc_1': np.float64(24.08)}, {'fwa_1': np.float64(27.71), 'fwa_2': np.float64(26.94), 'mtc_1': np.float64(28.59)}, {'fwa_1': np.float64(26.3), 'fwa_2': np.float64(27.95), 'mtc_1': np.float64(27.3)}, {'fwa_1': np.float64(28.34), 'fwa_2': np.float64(28.15), 'mtc_1': np.float64(24.2)}, {'fwa_1': np.float64(26.69), 'fwa_2': np.float64(26.65), 'mtc_1': np.float64(27.02)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.31132359988987446,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.494 Mbps\n- Average MTC Throughput: 27.276 Mbps\n- Average eMBB Throughput: 27.247 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.276Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.605Mbps\n  fwa_2: Throughput=26.889Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4647424998693168,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(25.95), 'fwa_2': np.float64(29.99), 'mtc_1': np.float64(25.13)}, {'fwa_1': np.float64(28.42), 'fwa_2': np.float64(26.48), 'mtc_1': np.float64(26.31)}, {'fwa_1': np.float64(27.83), 'fwa_2': np.float64(30.7), 'mtc_1': np.float64(27.64)}, {'fwa_1': np.float64(27.06), 'fwa_2': np.float64(26.27), 'mtc_1': np.float64(25.09)}, {'fwa_1': np.float64(27.28), 'fwa_2': np.float64(26.32), 'mtc_1': np.float64(27.91)}, {'fwa_1': np.float64(27.15), 'fwa_2': np.float64(27.26), 'mtc_1': np.float64(29.0)}, {'fwa_1': np.float64(27.93), 'fwa_2': np.float64(25.38), 'mtc_1': np.float64(27.3)}, {'fwa_1': np.float64(26.49), 'fwa_2': np.float64(27.02), 'mtc_1': np.float64(29.33)}, {'fwa_1': np.float64(28.96), 'fwa_2': np.float64(24.38), 'mtc_1': np.float64(28.35)}, {'fwa_1': np.float64(28.97), 'fwa_2': np.float64(25.09), 'mtc_1': np.float64(26.69)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30867259996011853,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.044 Mbps\n- Average MTC Throughput: 27.347 Mbps\n- Average eMBB Throughput: 27.022 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.347Mbps\n\neMBB UEs:\n  fwa_1: Throughput=26.816Mbps\n  fwa_2: Throughput=27.228Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4674762999638915,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.36), 'fwa_2': np.float64(26.39), 'mtc_1': np.float64(25.87)}, {'fwa_1': np.float64(26.69), 'fwa_2': np.float64(25.54), 'mtc_1': np.float64(30.67)}, {'fwa_1': np.float64(27.78), 'fwa_2': np.float64(30.4), 'mtc_1': np.float64(29.01)}, {'fwa_1': np.float64(26.81), 'fwa_2': np.float64(26.12), 'mtc_1': np.float64(26.59)}, {'fwa_1': np.float64(24.79), 'fwa_2': np.float64(25.27), 'mtc_1': np.float64(25.45)}, {'fwa_1': np.float64(27.2), 'fwa_2': np.float64(30.48), 'mtc_1': np.float64(27.3)}, {'fwa_1': np.float64(24.98), 'fwa_2': np.float64(28.41), 'mtc_1': np.float64(24.98)}, {'fwa_1': np.float64(26.41), 'fwa_2': np.float64(27.98), 'mtc_1': np.float64(30.63)}, {'fwa_1': np.float64(27.98), 'fwa_2': np.float64(27.21), 'mtc_1': np.float64(26.62)}, {'fwa_1': np.float64(26.17), 'fwa_2': np.float64(24.47), 'mtc_1': np.float64(26.35)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3037906000390649,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.588 Mbps\n- Average MTC Throughput: 26.866 Mbps\n- Average eMBB Throughput: 27.794 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.866Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.919Mbps\n  fwa_2: Throughput=27.669Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46489519998431206,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(26.94), 'fwa_2': np.float64(24.19), 'mtc_1': np.float64(27.35)}, {'fwa_1': np.float64(30.12), 'fwa_2': np.float64(28.0), 'mtc_1': np.float64(25.42)}, {'fwa_1': np.float64(25.38), 'fwa_2': np.float64(27.88), 'mtc_1': np.float64(27.9)}, {'fwa_1': np.float64(29.06), 'fwa_2': np.float64(31.26), 'mtc_1': np.float64(26.4)}, {'fwa_1': np.float64(30.23), 'fwa_2': np.float64(29.43), 'mtc_1': np.float64(26.35)}, {'fwa_1': np.float64(26.54), 'fwa_2': np.float64(27.11), 'mtc_1': np.float64(27.32)}, {'fwa_1': np.float64(25.47), 'fwa_2': np.float64(30.74), 'mtc_1': np.float64(25.13)}, {'fwa_1': np.float64(29.98), 'fwa_2': np.float64(26.34), 'mtc_1': np.float64(26.22)}, {'fwa_1': np.float64(27.8), 'fwa_2': np.float64(24.33), 'mtc_1': np.float64(28.43)}, {'fwa_1': np.float64(27.68), 'fwa_2': np.float64(27.42), 'mtc_1': np.float64(28.14)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.304594999877736,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.041 Mbps\n- Average MTC Throughput: 27.554 Mbps\n- Average eMBB Throughput: 27.5205 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.554Mbps\n\neMBB UEs:\n  fwa_1: Throughput=26.818Mbps\n  fwa_2: Throughput=28.223Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4644626001827419,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.61), 'fwa_2': np.float64(29.07), 'mtc_1': np.float64(27.62)}, {'fwa_1': np.float64(28.31), 'fwa_2': np.float64(28.37), 'mtc_1': np.float64(28.2)}, {'fwa_1': np.float64(26.31), 'fwa_2': np.float64(27.66), 'mtc_1': np.float64(28.98)}, {'fwa_1': np.float64(27.82), 'fwa_2': np.float64(29.76), 'mtc_1': np.float64(29.04)}, {'fwa_1': np.float64(24.88), 'fwa_2': np.float64(27.97), 'mtc_1': np.float64(30.71)}, {'fwa_1': np.float64(27.62), 'fwa_2': np.float64(29.36), 'mtc_1': np.float64(27.24)}, {'fwa_1': np.float64(25.22), 'fwa_2': np.float64(27.35), 'mtc_1': np.float64(22.9)}, {'fwa_1': np.float64(27.77), 'fwa_2': np.float64(25.36), 'mtc_1': np.float64(27.97)}, {'fwa_1': np.float64(24.62), 'fwa_2': np.float64(30.07), 'mtc_1': np.float64(27.23)}, {'fwa_1': np.float64(26.01), 'fwa_2': np.float64(27.27), 'mtc_1': np.float64(25.66)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30404210020788014,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 53.474000000000004 Mbps\n- Average MTC Throughput: 27.449 Mbps\n- Average eMBB Throughput: 26.737000000000002 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=27.449Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.035Mbps\n  fwa_2: Throughput=26.439Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.468774399952963,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(26.78), 'fwa_2': np.float64(22.67), 'mtc_1': np.float64(27.48)}, {'fwa_1': np.float64(28.49), 'fwa_2': np.float64(25.33), 'mtc_1': np.float64(25.22)}, {'fwa_1': np.float64(25.95), 'fwa_2': np.float64(27.99), 'mtc_1': np.float64(29.94)}, {'fwa_1': np.float64(27.63), 'fwa_2': np.float64(27.4), 'mtc_1': np.float64(26.74)}, {'fwa_1': np.float64(26.25), 'fwa_2': np.float64(26.31), 'mtc_1': np.float64(27.62)}, {'fwa_1': np.float64(25.64), 'fwa_2': np.float64(25.79), 'mtc_1': np.float64(28.43)}, {'fwa_1': np.float64(28.82), 'fwa_2': np.float64(25.65), 'mtc_1': np.float64(27.65)}, {'fwa_1': np.float64(27.64), 'fwa_2': np.float64(27.63), 'mtc_1': np.float64(26.14)}, {'fwa_1': np.float64(24.93), 'fwa_2': np.float64(29.84), 'mtc_1': np.float64(26.57)}, {'fwa_1': np.float64(28.23), 'fwa_2': np.float64(25.79), 'mtc_1': np.float64(28.7)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30473700002767146,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.683 Mbps\n- Average MTC Throughput: 28.08 Mbps\n- Average eMBB Throughput: 27.3415 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=28.08Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.273Mbps\n  fwa_2: Throughput=27.41Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4639769000932574,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(25.52), 'fwa_2': np.float64(27.13), 'mtc_1': np.float64(28.77)}, {'fwa_1': np.float64(26.18), 'fwa_2': np.float64(27.23), 'mtc_1': np.float64(30.24)}, {'fwa_1': np.float64(28.29), 'fwa_2': np.float64(26.85), 'mtc_1': np.float64(28.01)}, {'fwa_1': np.float64(29.58), 'fwa_2': np.float64(27.72), 'mtc_1': np.float64(28.35)}, {'fwa_1': np.float64(28.09), 'fwa_2': np.float64(28.0), 'mtc_1': np.float64(29.08)}, {'fwa_1': np.float64(24.78), 'fwa_2': np.float64(27.5), 'mtc_1': np.float64(28.4)}, {'fwa_1': np.float64(25.27), 'fwa_2': np.float64(29.21), 'mtc_1': np.float64(26.61)}, {'fwa_1': np.float64(28.32), 'fwa_2': np.float64(28.82), 'mtc_1': np.float64(28.35)}, {'fwa_1': np.float64(28.62), 'fwa_2': np.float64(26.75), 'mtc_1': np.float64(28.69)}, {'fwa_1': np.float64(28.08), 'fwa_2': np.float64(24.88), 'mtc_1': np.float64(24.3)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3025941997766495,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to MTC class to ensure each device achieves at least 30 Mbit/s, while maintaining fair and efficient resource allocation for other classes (eMBB/FWA) without degrading their performance.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.078 Mbps\n- Average MTC Throughput: 26.887 Mbps\n- Average eMBB Throughput: 27.039 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.887Mbps\n\neMBB UEs:\n  fwa_1: Throughput=26.964Mbps\n  fwa_2: Throughput=27.114Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 100}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46924669994041324,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize MTC devices by ensuring sufficient transmit power to achieve the required target SNR, balancing battery consumption with reliable uplink performance. Maintain high TX power to support the 30 Mbit/s per MTC device requirement while respecting per-class QoS constraints.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.38), 'fwa_2': np.float64(27.45), 'mtc_1': np.float64(27.94)}, {'fwa_1': np.float64(28.18), 'fwa_2': np.float64(26.44), 'mtc_1': np.float64(28.9)}, {'fwa_1': np.float64(27.64), 'fwa_2': np.float64(25.41), 'mtc_1': np.float64(28.98)}, {'fwa_1': np.float64(26.51), 'fwa_2': np.float64(25.79), 'mtc_1': np.float64(27.13)}, {'fwa_1': np.float64(26.4), 'fwa_2': np.float64(30.45), 'mtc_1': np.float64(25.12)}, {'fwa_1': np.float64(28.36), 'fwa_2': np.float64(24.07), 'mtc_1': np.float64(27.43)}, {'fwa_1': np.float64(25.24), 'fwa_2': np.float64(29.66), 'mtc_1': np.float64(27.15)}, {'fwa_1': np.float64(25.81), 'fwa_2': np.float64(28.39), 'mtc_1': np.float64(25.66)}, {'fwa_1': np.float64(23.52), 'fwa_2': np.float64(26.35), 'mtc_1': np.float64(24.07)}, {'fwa_1': np.float64(28.6), 'fwa_2': np.float64(27.15), 'mtc_1': np.float64(26.5)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 18}</policy>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.1493818999733776,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block overlapping PRBs for MTC UEs based on their RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0687726999167353,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0702566001564264,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0676105997990817,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0673631001263857,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0670018000528216,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0662281999830157,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.067584800068289,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.0703259999863803,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "l2",
+      "elapsed_s": 1.065421599894762,
+      "prompt": "You need to break down the following user intent into three simple intents for three specialized agents:\n\nUser Intent: The emergency has ended. Prioritize FWA at high spectral efficiency. MTC requires 5 Mbit/s and should save as much battery as possible.\n\nThe three agents are:\n1. Power Control Agent: Controls the target SNR of the uplink. Higher power means more battery consumption but better channel quality.\n2. Scheduler Agent: Controls the maximum throughput limit for each class of UE (MTC and eMBB/FWA).\n3. PRB Blocking Agent: Controls per-UE PRB (Physical Resource Block) blocking to preemptively avoid causing interference to neighboring cells. It can block or unblock overlap PRB ranges for individual UEs based on their RSRP patterns.\n\nBreak down the user intent into three simple intents, one for each agent. The agents are aware of their own capabilities, so just focus on what the user wants without detailing specific actions.\n\nKeep it simple and concise. All agents should be aware of the QoS requirements.\n\nProvide your response in this format:\n<power_intent>\n[Intent for power control agent]\n</power_intent>\n\n<scheduler_intent>\n[Intent for scheduler agent]\n</scheduler_intent>\n\n<prb_intent>\n[Intent for PRB blocking agent]\n</prb_intent>\n\nIf spectral efficiency or battery saving is required, you need to set it in the power control agent as the limits don't have an influence on those.\nLow battery usage can be reached with low TX power\nHigh spectral efficiency is reached via high tx power.\nMake sure to give the agents per-class instruction so the information is not lost!\nIf the user does not mention interference management, the PRB blocking agent should default to preemptively blocking PRBs for UEs that risk causing interference to neighboring cells based on their RSRP patterns.\n",
+      "response": "<power_intent>\nPrioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC UEs.\n</power_intent>\n\n<scheduler_intent>\nAllocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery savings.\n</scheduler_intent>\n\n<prb_intent>\nPreemptively block PRBs for MTC UEs that show high RSRP patterns to prevent interference to neighboring cells, ensuring interference management is maintained without impacting FWA performance.\n</prb_intent>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.2961881998926401,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=100mbps\n\nNo previous decisions recorded. Current limits: eMBB=100mbps, MTC=100mbps.\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.837 Mbps\n- Average MTC Throughput: 26.426 Mbps\n- Average eMBB Throughput: 27.4185 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=26.426Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.463Mbps\n  fwa_2: Throughput=27.374Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4888749998062849,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 18.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(24.73), 'fwa_2': np.float64(27.58), 'mtc_1': np.float64(27.06)}, {'fwa_1': np.float64(29.58), 'fwa_2': np.float64(25.22), 'mtc_1': np.float64(26.87)}, {'fwa_1': np.float64(30.92), 'fwa_2': np.float64(28.07), 'mtc_1': np.float64(27.05)}, {'fwa_1': np.float64(26.19), 'fwa_2': np.float64(29.45), 'mtc_1': np.float64(26.1)}, {'fwa_1': np.float64(25.08), 'fwa_2': np.float64(23.94), 'mtc_1': np.float64(27.51)}, {'fwa_1': np.float64(27.67), 'fwa_2': np.float64(31.43), 'mtc_1': np.float64(26.3)}, {'fwa_1': np.float64(29.12), 'fwa_2': np.float64(29.95), 'mtc_1': np.float64(26.6)}, {'fwa_1': np.float64(26.22), 'fwa_2': np.float64(27.72), 'mtc_1': np.float64(25.04)}, {'fwa_1': np.float64(29.04), 'fwa_2': np.float64(24.54), 'mtc_1': np.float64(25.46)}, {'fwa_1': np.float64(26.08), 'fwa_2': np.float64(25.84), 'mtc_1': np.float64(26.27)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 0}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3277390000876039,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[1s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 76.54599999999999 Mbps\n- Average MTC Throughput: 5.0 Mbps\n- Average eMBB Throughput: 38.272999999999996 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=5.0Mbps\n\neMBB UEs:\n  fwa_1: Throughput=37.545Mbps\n  fwa_2: Throughput=39.001Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.5014512999914587,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 15.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(39.0), 'fwa_2': np.float64(40.99), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(39.59), 'fwa_2': np.float64(42.18), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(33.57), 'fwa_2': np.float64(38.48), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(37.36), 'fwa_2': np.float64(35.56), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(36.85), 'fwa_2': np.float64(35.85), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(35.3), 'fwa_2': np.float64(35.87), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(39.03), 'fwa_2': np.float64(40.62), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(37.46), 'fwa_2': np.float64(40.25), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(38.95), 'fwa_2': np.float64(40.02), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(38.36), 'fwa_2': np.float64(40.19), 'mtc_1': np.float64(5.0)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 12}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.342622899916023,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[3s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 72.52199999999999 Mbps\n- Average MTC Throughput: 5.0 Mbps\n- Average eMBB Throughput: 36.260999999999996 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=5.0Mbps\n\neMBB UEs:\n  fwa_1: Throughput=36.64Mbps\n  fwa_2: Throughput=35.882Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.46481749997474253,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 12.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(41.42), 'fwa_2': np.float64(37.57), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(35.88), 'fwa_2': np.float64(32.99), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(38.01), 'fwa_2': np.float64(33.59), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(32.64), 'fwa_2': np.float64(39.31), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(34.36), 'fwa_2': np.float64(38.28), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(36.76), 'fwa_2': np.float64(39.98), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(36.13), 'fwa_2': np.float64(34.35), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(38.53), 'fwa_2': np.float64(36.05), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(34.18), 'fwa_2': np.float64(36.24), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(38.5), 'fwa_2': np.float64(30.47), 'mtc_1': np.float64(5.0)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 6}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.30986299994401634,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[4s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 70.174 Mbps\n- Average MTC Throughput: 5.0 Mbps\n- Average eMBB Throughput: 35.087 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=5.0Mbps\n\neMBB UEs:\n  fwa_1: Throughput=34.504Mbps\n  fwa_2: Throughput=35.67Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.45779809984378517,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 9.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(34.27), 'fwa_2': np.float64(33.57), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(32.82), 'fwa_2': np.float64(35.13), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(34.89), 'fwa_2': np.float64(38.5), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(36.77), 'fwa_2': np.float64(35.52), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(30.72), 'fwa_2': np.float64(32.49), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(31.77), 'fwa_2': np.float64(34.08), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(35.82), 'fwa_2': np.float64(37.15), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(37.26), 'fwa_2': np.float64(36.78), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(34.05), 'fwa_2': np.float64(36.0), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(36.68), 'fwa_2': np.float64(37.47), 'mtc_1': np.float64(5.0)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 3}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3204443999566138,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[5s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 68.24799999999999 Mbps\n- Average MTC Throughput: 5.0 Mbps\n- Average eMBB Throughput: 34.123999999999995 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=5.0Mbps\n\neMBB UEs:\n  fwa_1: Throughput=34.272Mbps\n  fwa_2: Throughput=33.976Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4608755998779088,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 6.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(34.13), 'fwa_2': np.float64(35.74), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(35.68), 'fwa_2': np.float64(36.79), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(35.6), 'fwa_2': np.float64(32.75), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(32.03), 'fwa_2': np.float64(33.05), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(36.87), 'fwa_2': np.float64(36.23), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(28.04), 'fwa_2': np.float64(30.66), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(35.38), 'fwa_2': np.float64(32.78), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(33.35), 'fwa_2': np.float64(37.8), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(37.7), 'fwa_2': np.float64(34.25), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(33.94), 'fwa_2': np.float64(29.7), 'mtc_1': np.float64(5.0)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 3}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.31053339992649853,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[6s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.539 Mbps\n- Average MTC Throughput: 4.762 Mbps\n- Average eMBB Throughput: 27.7695 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=4.762Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.505Mbps\n  fwa_2: Throughput=28.034Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.47448550001718104,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 3.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.01), 'fwa_2': np.float64(28.04), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(27.63), 'fwa_2': np.float64(29.49), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(29.42), 'fwa_2': np.float64(29.87), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(29.34), 'fwa_2': np.float64(27.34), 'mtc_1': np.float64(4.58)}, {'fwa_1': np.float64(25.7), 'fwa_2': np.float64(28.11), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(29.49), 'fwa_2': np.float64(28.37), 'mtc_1': np.float64(4.19)}, {'fwa_1': np.float64(26.88), 'fwa_2': np.float64(29.91), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(23.53), 'fwa_2': np.float64(26.26), 'mtc_1': np.float64(4.57)}, {'fwa_1': np.float64(25.91), 'fwa_2': np.float64(25.56), 'mtc_1': np.float64(4.29)}, {'fwa_1': np.float64(28.14), 'fwa_2': np.float64(27.39), 'mtc_1': np.float64(5.0)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 0}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3175510000437498,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[8s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 53.814 Mbps\n- Average MTC Throughput: 3.426 Mbps\n- Average eMBB Throughput: 26.907 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=3.426Mbps\n\neMBB UEs:\n  fwa_1: Throughput=26.745Mbps\n  fwa_2: Throughput=27.069Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.472402699990198,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 0.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(27.41), 'fwa_2': np.float64(24.49), 'mtc_1': np.float64(4.18)}, {'fwa_1': np.float64(24.13), 'fwa_2': np.float64(30.37), 'mtc_1': np.float64(2.96)}, {'fwa_1': np.float64(25.19), 'fwa_2': np.float64(28.93), 'mtc_1': np.float64(4.38)}, {'fwa_1': np.float64(29.46), 'fwa_2': np.float64(26.35), 'mtc_1': np.float64(1.84)}, {'fwa_1': np.float64(26.29), 'fwa_2': np.float64(27.26), 'mtc_1': np.float64(2.75)}, {'fwa_1': np.float64(27.93), 'fwa_2': np.float64(26.88), 'mtc_1': np.float64(3.28)}, {'fwa_1': np.float64(25.48), 'fwa_2': np.float64(25.49), 'mtc_1': np.float64(4.22)}, {'fwa_1': np.float64(28.69), 'fwa_2': np.float64(26.74), 'mtc_1': np.float64(3.12)}, {'fwa_1': np.float64(27.93), 'fwa_2': np.float64(27.47), 'mtc_1': np.float64(3.47)}, {'fwa_1': np.float64(24.92), 'fwa_2': np.float64(26.71), 'mtc_1': np.float64(4.06)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 0}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.2850254001095891,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[8s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 54.568 Mbps\n- Average MTC Throughput: 3.266 Mbps\n- Average eMBB Throughput: 27.284 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=3.266Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.779Mbps\n  fwa_2: Throughput=26.789Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4567693998105824,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 0.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(28.67), 'fwa_2': np.float64(25.7), 'mtc_1': np.float64(2.47)}, {'fwa_1': np.float64(29.26), 'fwa_2': np.float64(29.97), 'mtc_1': np.float64(2.5)}, {'fwa_1': np.float64(27.72), 'fwa_2': np.float64(24.78), 'mtc_1': np.float64(3.39)}, {'fwa_1': np.float64(26.33), 'fwa_2': np.float64(28.21), 'mtc_1': np.float64(3.13)}, {'fwa_1': np.float64(28.6), 'fwa_2': np.float64(25.94), 'mtc_1': np.float64(2.72)}, {'fwa_1': np.float64(27.86), 'fwa_2': np.float64(28.33), 'mtc_1': np.float64(2.81)}, {'fwa_1': np.float64(29.68), 'fwa_2': np.float64(27.5), 'mtc_1': np.float64(3.47)}, {'fwa_1': np.float64(24.24), 'fwa_2': np.float64(27.44), 'mtc_1': np.float64(3.14)}, {'fwa_1': np.float64(25.82), 'fwa_2': np.float64(26.22), 'mtc_1': np.float64(5.0)}, {'fwa_1': np.float64(29.59), 'fwa_2': np.float64(23.8), 'mtc_1': np.float64(4.04)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 0}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3250709001440555,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[9s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 53.906 Mbps\n- Average MTC Throughput: 2.862 Mbps\n- Average eMBB Throughput: 26.953 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=2.862Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.272Mbps\n  fwa_2: Throughput=26.634Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4600772000849247,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 0.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(29.05), 'fwa_2': np.float64(28.23), 'mtc_1': np.float64(1.66)}, {'fwa_1': np.float64(28.87), 'fwa_2': np.float64(25.84), 'mtc_1': np.float64(3.36)}, {'fwa_1': np.float64(28.33), 'fwa_2': np.float64(28.3), 'mtc_1': np.float64(2.03)}, {'fwa_1': np.float64(26.7), 'fwa_2': np.float64(27.17), 'mtc_1': np.float64(2.45)}, {'fwa_1': np.float64(29.77), 'fwa_2': np.float64(24.87), 'mtc_1': np.float64(3.56)}, {'fwa_1': np.float64(22.8), 'fwa_2': np.float64(25.21), 'mtc_1': np.float64(2.73)}, {'fwa_1': np.float64(24.24), 'fwa_2': np.float64(26.02), 'mtc_1': np.float64(2.79)}, {'fwa_1': np.float64(29.85), 'fwa_2': np.float64(25.8), 'mtc_1': np.float64(2.99)}, {'fwa_1': np.float64(26.17), 'fwa_2': np.float64(28.09), 'mtc_1': np.float64(3.68)}, {'fwa_1': np.float64(26.94), 'fwa_2': np.float64(26.81), 'mtc_1': np.float64(3.36)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 0}</policy>"
+    },
+    {
+      "agent": "scheduler",
+      "elapsed_s": 0.3281711998861283,
+      "prompt": "You are a 5G scheduling agent that sets throughput limits for UE classes (MTC and eMBB/FWA).\n\nRULES:\n- Output a JSON dict with integer 'embb' and 'mtc' keys between <policy></policy> tags.\n- Values must be integers between 3 and 100 (Mbps).\n- Follow the intent EXACTLY. If it says specific values, use those exact values.\n\nINTENT: Allocate maximum throughput to FWA class to ensure high spectral efficiency, and limit MTC throughput to 5 Mbit/s while prioritizing battery conservation.\n\nCURRENT LIMITS: eMBB=100mbps, MTC=5mbps\n\n=== RECENT SCHEDULER DECISIONS (most recent first) ===\n[10s ago] Changed limits: eMBB 100->100mbps, MTC 100->5mbps\n  Throughput achieved: eMBB avg=27.4 (min=27.4, max=27.5)mbps, activity=N/Ambps, MTC avg=26.4 (min=26.4, max=26.4)mbps\n\nCurrent limits: eMBB=100mbps, MTC=5mbps\n\n\nNETWORK STATE:\nNetwork Summary:\n- MTC UEs: 1\n- eMBB UEs: 2\n- eMBB Activity: 55.92 Mbps\n- Average MTC Throughput: 2.915 Mbps\n- Average eMBB Throughput: 27.96 Mbps\n\nMTC UEs:\n  mtc_1: Throughput=2.915Mbps\n\neMBB UEs:\n  fwa_1: Throughput=27.912Mbps\n  fwa_2: Throughput=28.008Mbps\n\n\nRespond with ONLY the policy tags. Example: <policy>{\"embb\": 3, \"mtc\": 3}</policy>",
+      "response": "<policy>{\"embb\": 100, \"mtc\": 5}</policy>"
+    },
+    {
+      "agent": "power",
+      "elapsed_s": 0.4623197999317199,
+      "prompt": "You manage UL power for two FWA UEs and one MTC UE. Choose desired per-UE target SNR in dB between -2 and 18, interpreted as final target. Higher target generally improves rates at increased transmit power. The actuator limits each change to 3 dB. Low MTC power is useful when explicitly requested, subject to throughput needs. Use the sub-intent and the recent measured rates. Respond only as <policy>{\"fwa_1\": number, \"fwa_2\": number, \"mtc_1\": number}</policy>.\nSub-intent: Prioritize high transmit power to achieve high spectral efficiency for FWA, while minimizing transmit power to conserve battery for MTC users.\nCurrent SNR dB: {'fwa_1': 18.0, 'fwa_2': 18.0, 'mtc_1': 0.0}\nLast 10 one-second throughput readings, Mbit/s: [{'fwa_1': np.float64(27.89), 'fwa_2': np.float64(27.25), 'mtc_1': np.float64(2.86)}, {'fwa_1': np.float64(26.36), 'fwa_2': np.float64(27.27), 'mtc_1': np.float64(2.74)}, {'fwa_1': np.float64(28.84), 'fwa_2': np.float64(27.91), 'mtc_1': np.float64(1.9)}, {'fwa_1': np.float64(29.39), 'fwa_2': np.float64(25.4), 'mtc_1': np.float64(3.62)}, {'fwa_1': np.float64(30.02), 'fwa_2': np.float64(27.65), 'mtc_1': np.float64(2.86)}, {'fwa_1': np.float64(25.62), 'fwa_2': np.float64(30.3), 'mtc_1': np.float64(3.42)}, {'fwa_1': np.float64(26.14), 'fwa_2': np.float64(27.7), 'mtc_1': np.float64(2.8)}, {'fwa_1': np.float64(28.88), 'fwa_2': np.float64(31.1), 'mtc_1': np.float64(2.46)}, {'fwa_1': np.float64(26.85), 'fwa_2': np.float64(27.94), 'mtc_1': np.float64(2.37)}, {'fwa_1': np.float64(29.13), 'fwa_2': np.float64(27.56), 'mtc_1': np.float64(4.11)}]",
+      "response": "<policy>{\"fwa_1\": 18, \"fwa_2\": 18, \"mtc_1\": 0}</policy>"
+    }
+  ]
+}

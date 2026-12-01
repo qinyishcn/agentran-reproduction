@@ -1,0 +1,11 @@
+services:
+  oai-gnb:
+    image: agentran-repro-gnb:software
+    build: !reset null
+    # Force OAI's software-only fallback if a small lock limit would let mlockall
+    # succeed initially and then prevent further thread stacks from being mapped.
+    ulimits:
+      memlock: 0
+  oai-nr-ue:
+    image: agentran-repro-nrue:software
+    build: !reset null

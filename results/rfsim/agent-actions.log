@@ -1,0 +1,52 @@
+2026-12-01T08:21:28.139614503Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:29.874537703Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:29.874569866Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:31.536844304Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:32.070242487Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:21:32.070262748Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:21:33.732997704Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:34.301328464Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:34.301575066Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:35.963210213Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:36.387206425Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:21:36.387237071Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:21:38.049141476Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:38.628541938Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:38.628570068Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:40.294119301Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:40.951059072Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:21:40.951077534Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:21:42.613900805Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:43.232050275Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:43.232079874Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:44.894572418Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:45.583481536Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:21:45.583511479Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:21:47.245694366Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:47.988493469Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:47.988513870Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:49.651074019Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:50.399433427Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:21:50.399454982Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:21:52.064173308Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:52.836641615Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:52.836662646Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:54.498281536Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:55.244719360Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:21:55.244751047Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:21:56.905748084Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:21:57.648667549Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:21:57.648694849Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:21:59.310156223Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:22:00.028940250Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:22:00.028960373Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:22:01.689853366Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:22:02.437739046Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:22:02.437759189Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:22:04.103419854Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:22:04.797348886Z We have a policy: {'embb': 3, 'mtc': 3}
+2026-12-01T08:22:04.797369414Z [Scheduler Agent] Updating scheduler config: eMBB 1->3mbps, MTC 1->3mbps
+2026-12-01T08:22:06.458165314Z   Result: Successfully updated scheduler configuration:
+2026-12-01T08:22:07.227648894Z We have a policy: {'embb': 1, 'mtc': 1}
+2026-12-01T08:22:07.227673785Z [Scheduler Agent] Updating scheduler config: eMBB 3->1mbps, MTC 3->1mbps
+2026-12-01T08:22:08.890429072Z   Result: Successfully updated scheduler configuration:

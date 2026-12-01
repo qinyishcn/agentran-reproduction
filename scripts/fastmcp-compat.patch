@@ -1,0 +1,24 @@
+diff --git a/mcp_local_UL.py b/mcp_local_UL.py
+--- a/mcp_local_UL.py
++++ b/mcp_local_UL.py
+@@ -5,7 +5,7 @@
+ 
+ from typing import Any, Dict, List, Optional
+ import httpx
+-from mcp.server.fastmcp import FastMCP
++from fastmcp import FastMCP
+ import json
+ 
+ # Initialize FastMCP server
+diff --git a/agents/scheduling_agent.py b/agents/scheduling_agent.py
+--- a/agents/scheduling_agent.py
++++ b/agents/scheduling_agent.py
+@@ -36,7 +36,7 @@ class SchedulerControlAgent(BaseAgent):
+ 
+     async def work_loop(self):
+         async with self.client:
+-            await self.client.ping()
++            await self.client.list_tools()
+             print(f"[Scheduler Agent] Started with config: {self.config}")
+ 
+             while self.running:

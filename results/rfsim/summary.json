@@ -1,0 +1,85 @@
+{
+  "agent_traffic": {
+    "samples": 43,
+    "mean_mbps": 6.453953488372093,
+    "min_mbps": 2.78,
+    "max_mbps": 10.1,
+    "lost_packets": 0,
+    "total_packets": 23961
+  },
+  "gnb_initial_cap_mbps": 3,
+  "gnb_alternating_changes": 17,
+  "median_gnb_change_interval_s": 2.3794291019439697,
+  "fixed_cap_results": {
+    "1": {
+      "trials": 3,
+      "mean_of_trial_means_mbps": 3.6147619047619046
+    },
+    "3": {
+      "trials": 3,
+      "mean_of_trial_means_mbps": 9.332857142857142
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "cap_mbps": 1,
+      "samples": 7,
+      "mean_mbps": 3.7,
+      "min_mbps": 3.59,
+      "max_mbps": 3.77,
+      "lost_packets": 0,
+      "total_packets": 2236
+    },
+    {
+      "trial": 2,
+      "cap_mbps": 3,
+      "samples": 7,
+      "mean_mbps": 9.237142857142857,
+      "min_mbps": 9.05,
+      "max_mbps": 9.37,
+      "lost_packets": 0,
+      "total_packets": 5583
+    },
+    {
+      "trial": 3,
+      "cap_mbps": 3,
+      "samples": 7,
+      "mean_mbps": 9.391428571428571,
+      "min_mbps": 9.36,
+      "max_mbps": 9.46,
+      "lost_packets": 0,
+      "total_packets": 5675
+    },
+    {
+      "trial": 4,
+      "cap_mbps": 1,
+      "samples": 7,
+      "mean_mbps": 3.4757142857142855,
+      "min_mbps": 3.23,
+      "max_mbps": 3.66,
+      "lost_packets": 0,
+      "total_packets": 2100
+    },
+    {
+      "trial": 5,
+      "cap_mbps": 1,
+      "samples": 7,
+      "mean_mbps": 3.6685714285714286,
+      "min_mbps": 3.63,
+      "max_mbps": 3.69,
+      "lost_packets": 0,
+      "total_packets": 2217
+    },
+    {
+      "trial": 6,
+      "cap_mbps": 3,
+      "samples": 7,
+      "mean_mbps": 9.37,
+      "min_mbps": 9.32,
+      "max_mbps": 9.44,
+      "lost_packets": 0,
+      "total_packets": 5662
+    }
+  ]
+}

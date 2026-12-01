@@ -1,0 +1,9 @@
+aiohttp==3.14.5
+fastmcp==4.2.6
+httpx==0.29.0
+matplotlib==3.11.2
+mcp==2.3.0
+numpy==2.5.5
+ollama==0.6.3
+scikit-learn==1.9.1
+scipy==1.18.1

@@ -1,0 +1,17 @@
+# Apply after upstream/deploy/docker-compose.yml with Docker Compose 2.40+.
+# A host OpenAI-compatible model replaces the default GPU container.
+services:
+  mysql:
+    depends_on: !reset {}
+  influxdb:
+    ports: !override
+      - "127.0.0.1:18087:8086"
+  l2-manager:
+    depends_on: !reset {}
+    environment:
+      VLLM_URL: ${AGENTRAN_HOST_LLM_URL:-http://10.71.0.1:18791}
+      VLLM_MODEL: ${AGENTRAN_HOST_MODEL:-qwen3-4b-instruct-2507}
+  scheduler-agent:
+    environment:
+      VLLM_URL: ${AGENTRAN_HOST_LLM_URL:-http://10.71.0.1:18791}
+      VLLM_MODEL: ${AGENTRAN_HOST_MODEL:-qwen3-4b-instruct-2507}

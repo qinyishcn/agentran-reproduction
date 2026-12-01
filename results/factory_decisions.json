@@ -1,0 +1,656 @@
+{
+  "geometry": "west-boundary",
+  "model": "qwen3-4b-instruct-2507",
+  "trials": [
+    {
+      "trial_seed": 20261201,
+      "reference": {
+        "accuracy": 0.8661538461538462,
+        "recall": 0.873015873015873,
+        "false_positive_rate": 0.14338235294117646,
+        "tp": 330,
+        "tn": 233,
+        "fp": 39,
+        "fn": 48,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.8815384615384615,
+          "recall": 0.9002932551319648,
+          "false_positive_rate": 0.13915857605177995,
+          "tp": 307,
+          "tn": 266,
+          "fp": 43,
+          "fn": 34,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.19538461538461538,
+          "recall": 0.0,
+          "false_positive_rate": 0.0,
+          "tp": 0,
+          "tn": 127,
+          "fp": 0,
+          "fn": 523,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "Recent window shows improved recall (0.900 vs 0.873) and higher accuracy (0.882 vs 0.866), indicating better detection of true alerts. The reduction in false negatives (fn: 34 vs 48) suggests a clear persistent loss of effectiveness in previous model, warranting retraining with fresh labeled data to maintain high alert sensitivity.",
+          "elapsed_s": 1.31221739994362,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8661538461538462, \"recall\": 0.873015873015873, \"false_positive_rate\": 0.14338235294117646, \"tp\": 330, \"tn\": 233, \"fp\": 39, \"fn\": 48, \"n\": 650}\nRecent window: {\"accuracy\": 0.8815384615384615, \"recall\": 0.9002932551319648, \"false_positive_rate\": 0.13915857605177995, \"tp\": 307, \"tn\": 266, \"fp\": 43, \"fn\": 34, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recent window shows improved recall (0.900 vs 0.873) and higher accuracy (0.882 vs 0.866), indicating better detection of true alerts. The reduction in false negatives (fn: 34 vs 48) suggests a clear persistent loss of effectiveness in previous model, warranting retraining with fresh labeled data to maintain high alert sensitivity.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "The recent window shows a catastrophic drop in accuracy and recall, with zero true positives and a complete loss of alert detection capability, indicating a clear persistent loss of effectiveness.",
+          "elapsed_s": 1.246674899943173,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8661538461538462, \"recall\": 0.873015873015873, \"false_positive_rate\": 0.14338235294117646, \"tp\": 330, \"tn\": 233, \"fp\": 39, \"fn\": 48, \"n\": 650}\nRecent window: {\"accuracy\": 0.19538461538461538, \"recall\": 0.0, \"false_positive_rate\": 0.0, \"tp\": 0, \"tn\": 127, \"fp\": 0, \"fn\": 523, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a catastrophic drop in accuracy and recall, with zero true positives and a complete loss of alert detection capability, indicating a clear persistent loss of effectiveness.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": true
+      },
+      "validation_accuracy_gain": {
+        "known": 0.018461538461538418,
+        "west": 0.6953846153846154
+      },
+      "validation_passed": true,
+      "deployed": {
+        "fixed": false,
+        "threshold": true,
+        "llm": true
+      }
+    },
+    {
+      "trial_seed": 20261202,
+      "reference": {
+        "accuracy": 0.8984615384615384,
+        "recall": 0.8954802259887006,
+        "false_positive_rate": 0.09797297297297297,
+        "tp": 317,
+        "tn": 267,
+        "fp": 29,
+        "fn": 37,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.8861538461538462,
+          "recall": 0.8972972972972973,
+          "false_positive_rate": 0.12857142857142856,
+          "tp": 332,
+          "tn": 244,
+          "fp": 36,
+          "fn": 38,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.9276923076923077,
+          "recall": 0.9501915708812261,
+          "false_positive_rate": 0.1640625,
+          "tp": 496,
+          "tn": 107,
+          "fp": 21,
+          "fn": 26,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "Recall has slightly decreased and false positive rate has increased, indicating a persistent loss of effectiveness, especially in detecting true alerts.",
+          "elapsed_s": 0.9814905000384897,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8984615384615384, \"recall\": 0.8954802259887006, \"false_positive_rate\": 0.09797297297297297, \"tp\": 317, \"tn\": 267, \"fp\": 29, \"fn\": 37, \"n\": 650}\nRecent window: {\"accuracy\": 0.8861538461538462, \"recall\": 0.8972972972972973, \"false_positive_rate\": 0.12857142857142856, \"tp\": 332, \"tn\": 244, \"fp\": 36, \"fn\": 38, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has slightly decreased and false positive rate has increased, indicating a persistent loss of effectiveness, especially in detecting true alerts.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "Recent window shows a significant improvement in recall (from 0.895 to 0.950) and a reduction in false negatives (from 37 to 26), indicating better detection of true alerts. While false positive rate increased slightly, the overall performance, especially in identifying true positives, has improved, suggesting the model is losing effectiveness in stable conditions due to missed alerts. Retraining with fresh labeled data is warranted to maintain high recall and reduce missed true alerts.",
+          "elapsed_s": 1.9038388999179006,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8984615384615384, \"recall\": 0.8954802259887006, \"false_positive_rate\": 0.09797297297297297, \"tp\": 317, \"tn\": 267, \"fp\": 29, \"fn\": 37, \"n\": 650}\nRecent window: {\"accuracy\": 0.9276923076923077, \"recall\": 0.9501915708812261, \"false_positive_rate\": 0.1640625, \"tp\": 496, \"tn\": 107, \"fp\": 21, \"fn\": 26, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recent window shows a significant improvement in recall (from 0.895 to 0.950) and a reduction in false negatives (from 37 to 26), indicating better detection of true alerts. While false positive rate increased slightly, the overall performance, especially in identifying true positives, has improved, suggesting the model is losing effectiveness in stable conditions due to missed alerts. Retraining with fresh labeled data is warranted to maintain high recall and reduce missed true alerts.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": false
+      },
+      "validation_accuracy_gain": {
+        "known": 0.006923076923076921,
+        "west": -0.0015384615384614886
+      },
+      "validation_passed": false,
+      "deployed": {
+        "fixed": false,
+        "threshold": false,
+        "llm": false
+      }
+    },
+    {
+      "trial_seed": 20261203,
+      "reference": {
+        "accuracy": 0.8830769230769231,
+        "recall": 0.9123711340206185,
+        "false_positive_rate": 0.16030534351145037,
+        "tp": 354,
+        "tn": 220,
+        "fp": 42,
+        "fn": 34,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.9184615384615384,
+          "recall": 0.9635416666666666,
+          "false_positive_rate": 0.14661654135338345,
+          "tp": 370,
+          "tn": 227,
+          "fp": 39,
+          "fn": 14,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.9,
+          "recall": 0.9117082533589251,
+          "false_positive_rate": 0.14728682170542637,
+          "tp": 475,
+          "tn": 110,
+          "fp": 19,
+          "fn": 46,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "keep",
+          "reason": "The recent window shows improved recall (0.963 vs 0.912) and lower false positive rate (0.147 vs 0.160), with fewer missed true alerts (fn: 14 vs 34), indicating stable and effective performance. No clear persistent loss of effectiveness is present.",
+          "elapsed_s": 1.277041899971664,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8830769230769231, \"recall\": 0.9123711340206185, \"false_positive_rate\": 0.16030534351145037, \"tp\": 354, \"tn\": 220, \"fp\": 42, \"fn\": 34, \"n\": 650}\nRecent window: {\"accuracy\": 0.9184615384615384, \"recall\": 0.9635416666666666, \"false_positive_rate\": 0.14661654135338345, \"tp\": 370, \"tn\": 227, \"fp\": 39, \"fn\": 14, \"n\": 650}",
+          "raw_response": "{\"action\": \"keep\", \"reason\": \"The recent window shows improved recall (0.963 vs 0.912) and lower false positive rate (0.147 vs 0.160), with fewer missed true alerts (fn: 14 vs 34), indicating stable and effective performance. No clear persistent loss of effectiveness is present.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "Recall has slightly decreased from 0.912 to 0.912 (stable), but false positive rate improved, and more false negatives (fn: 34 to 46) indicate a persistent loss of effectiveness in detecting true alerts, warranting retraining.",
+          "elapsed_s": 1.450918700080365,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8830769230769231, \"recall\": 0.9123711340206185, \"false_positive_rate\": 0.16030534351145037, \"tp\": 354, \"tn\": 220, \"fp\": 42, \"fn\": 34, \"n\": 650}\nRecent window: {\"accuracy\": 0.9, \"recall\": 0.9117082533589251, \"false_positive_rate\": 0.14728682170542637, \"tp\": 475, \"tn\": 110, \"fp\": 19, \"fn\": 46, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has slightly decreased from 0.912 to 0.912 (stable), but false positive rate improved, and more false negatives (fn: 34 to 46) indicate a persistent loss of effectiveness in detecting true alerts, warranting retraining.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": false
+      },
+      "validation_accuracy_gain": {
+        "known": -0.006923076923076921,
+        "west": 0.01692307692307693
+      },
+      "validation_passed": false,
+      "deployed": {
+        "fixed": false,
+        "threshold": false,
+        "llm": false
+      }
+    },
+    {
+      "trial_seed": 20261204,
+      "reference": {
+        "accuracy": 0.9076923076923077,
+        "recall": 0.9610705596107056,
+        "false_positive_rate": 0.18410041841004185,
+        "tp": 395,
+        "tn": 195,
+        "fp": 44,
+        "fn": 16,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.9138461538461539,
+          "recall": 0.9745762711864406,
+          "false_positive_rate": 0.15878378378378377,
+          "tp": 345,
+          "tn": 249,
+          "fp": 47,
+          "fn": 9,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.18,
+          "recall": 0.007590132827324478,
+          "false_positive_rate": 0.08130081300813008,
+          "tp": 4,
+          "tn": 113,
+          "fp": 10,
+          "fn": 523,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "Recall has improved from 0.961 to 0.975, indicating better detection of true alerts, and false positive rate has decreased, suggesting reduced noise. While the overall performance is stable, the reduction in missed alerts (fn from 16 to 9) shows a clear persistent improvement in effectiveness, justifying retraining with fresh labeled data.",
+          "elapsed_s": 1.4230221000034362,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9076923076923077, \"recall\": 0.9610705596107056, \"false_positive_rate\": 0.18410041841004185, \"tp\": 395, \"tn\": 195, \"fp\": 44, \"fn\": 16, \"n\": 650}\nRecent window: {\"accuracy\": 0.9138461538461539, \"recall\": 0.9745762711864406, \"false_positive_rate\": 0.15878378378378377, \"tp\": 345, \"tn\": 249, \"fp\": 47, \"fn\": 9, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has improved from 0.961 to 0.975, indicating better detection of true alerts, and false positive rate has decreased, suggesting reduced noise. While the overall performance is stable, the reduction in missed alerts (fn from 16 to 9) shows a clear persistent improvement in effectiveness, justifying retraining with fresh labeled data.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "The recent window shows a severe drop in recall (0.0076) and accuracy (0.18), with a massive increase in false negatives (fn: 523), indicating a clear loss of effectiveness in detecting true alerts. This persistent degradation justifies retraining with fresh labelled data.",
+          "elapsed_s": 1.3648147999774665,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9076923076923077, \"recall\": 0.9610705596107056, \"false_positive_rate\": 0.18410041841004185, \"tp\": 395, \"tn\": 195, \"fp\": 44, \"fn\": 16, \"n\": 650}\nRecent window: {\"accuracy\": 0.18, \"recall\": 0.007590132827324478, \"false_positive_rate\": 0.08130081300813008, \"tp\": 4, \"tn\": 113, \"fp\": 10, \"fn\": 523, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a severe drop in recall (0.0076) and accuracy (0.18), with a massive increase in false negatives (fn: 523), indicating a clear loss of effectiveness in detecting true alerts. This persistent degradation justifies retraining with fresh labelled data.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": true
+      },
+      "validation_accuracy_gain": {
+        "known": 0.0007692307692308553,
+        "west": 0.6784615384615384
+      },
+      "validation_passed": true,
+      "deployed": {
+        "fixed": false,
+        "threshold": true,
+        "llm": true
+      }
+    },
+    {
+      "trial_seed": 20261205,
+      "reference": {
+        "accuracy": 0.9,
+        "recall": 0.9087837837837838,
+        "false_positive_rate": 0.10734463276836158,
+        "tp": 269,
+        "tn": 316,
+        "fp": 38,
+        "fn": 27,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.8953846153846153,
+          "recall": 0.87,
+          "false_positive_rate": 0.064,
+          "tp": 348,
+          "tn": 234,
+          "fp": 16,
+          "fn": 52,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.8907692307692308,
+          "recall": 0.9331941544885177,
+          "false_positive_rate": 0.22807017543859648,
+          "tp": 447,
+          "tn": 132,
+          "fp": 39,
+          "fn": 32,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "The recent window shows a significant drop in recall (from 0.9088 to 0.87) and a rise in false negatives (from 27 to 52), indicating a clear persistent loss of effectiveness in detecting true alerts.",
+          "elapsed_s": 1.7414484000764787,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9, \"recall\": 0.9087837837837838, \"false_positive_rate\": 0.10734463276836158, \"tp\": 269, \"tn\": 316, \"fp\": 38, \"fn\": 27, \"n\": 650}\nRecent window: {\"accuracy\": 0.8953846153846153, \"recall\": 0.87, \"false_positive_rate\": 0.064, \"tp\": 348, \"tn\": 234, \"fp\": 16, \"fn\": 52, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a significant drop in recall (from 0.9088 to 0.87) and a rise in false negatives (from 27 to 52), indicating a clear persistent loss of effectiveness in detecting true alerts.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "The recent window shows a significant drop in accuracy and a rise in false positive rate, with a persistent increase in false negatives (fn: 32 vs. 27), indicating a loss of effectiveness in detecting true alerts.",
+          "elapsed_s": 1.0866035998333246,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9, \"recall\": 0.9087837837837838, \"false_positive_rate\": 0.10734463276836158, \"tp\": 269, \"tn\": 316, \"fp\": 38, \"fn\": 27, \"n\": 650}\nRecent window: {\"accuracy\": 0.8907692307692308, \"recall\": 0.9331941544885177, \"false_positive_rate\": 0.22807017543859648, \"tp\": 447, \"tn\": 132, \"fp\": 39, \"fn\": 32, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a significant drop in accuracy and a rise in false positive rate, with a persistent increase in false negatives (fn: 32 vs. 27), indicating a loss of effectiveness in detecting true alerts.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": false
+      },
+      "validation_accuracy_gain": {
+        "known": -0.023076923076922995,
+        "west": 0.019230769230769162
+      },
+      "validation_passed": false,
+      "deployed": {
+        "fixed": false,
+        "threshold": false,
+        "llm": false
+      }
+    },
+    {
+      "trial_seed": 20261206,
+      "reference": {
+        "accuracy": 0.9,
+        "recall": 0.8783068783068783,
+        "false_positive_rate": 0.06985294117647059,
+        "tp": 332,
+        "tn": 253,
+        "fp": 19,
+        "fn": 46,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.8707692307692307,
+          "recall": 0.9,
+          "false_positive_rate": 0.16129032258064516,
+          "tp": 306,
+          "tn": 260,
+          "fp": 50,
+          "fn": 34,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.22923076923076924,
+          "recall": 0.001996007984031936,
+          "false_positive_rate": 0.006711409395973154,
+          "tp": 1,
+          "tn": 148,
+          "fp": 1,
+          "fn": 500,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "The recent window shows a significant drop in accuracy and a rise in false positive rate, with a clear increase in missed true alerts (fn increased from 46 to 34, recall dropped from 0.878 to 0.9, indicating potential under-detection). This indicates a persistent loss of effectiveness, warranting retraining.",
+          "elapsed_s": 1.622038000030443,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9, \"recall\": 0.8783068783068783, \"false_positive_rate\": 0.06985294117647059, \"tp\": 332, \"tn\": 253, \"fp\": 19, \"fn\": 46, \"n\": 650}\nRecent window: {\"accuracy\": 0.8707692307692307, \"recall\": 0.9, \"false_positive_rate\": 0.16129032258064516, \"tp\": 306, \"tn\": 260, \"fp\": 50, \"fn\": 34, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a significant drop in accuracy and a rise in false positive rate, with a clear increase in missed true alerts (fn increased from 46 to 34, recall dropped from 0.878 to 0.9, indicating potential under-detection). This indicates a persistent loss of effectiveness, warranting retraining.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "The recent window shows a catastrophic drop in recall (0.002) and accuracy (0.23), with a near-total failure to detect true alerts (tp=1, fn=500), indicating a clear loss of effectiveness and persistent missed true alerts.",
+          "elapsed_s": 1.4968156998511404,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9, \"recall\": 0.8783068783068783, \"false_positive_rate\": 0.06985294117647059, \"tp\": 332, \"tn\": 253, \"fp\": 19, \"fn\": 46, \"n\": 650}\nRecent window: {\"accuracy\": 0.22923076923076924, \"recall\": 0.001996007984031936, \"false_positive_rate\": 0.006711409395973154, \"tp\": 1, \"tn\": 148, \"fp\": 1, \"fn\": 500, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a catastrophic drop in recall (0.002) and accuracy (0.23), with a near-total failure to detect true alerts (tp=1, fn=500), indicating a clear loss of effectiveness and persistent missed true alerts.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": true
+      },
+      "validation_accuracy_gain": {
+        "known": -0.003076923076923088,
+        "west": 0.7515384615384615
+      },
+      "validation_passed": true,
+      "deployed": {
+        "fixed": false,
+        "threshold": true,
+        "llm": true
+      }
+    },
+    {
+      "trial_seed": 20261207,
+      "reference": {
+        "accuracy": 0.9030769230769231,
+        "recall": 0.9668874172185431,
+        "false_positive_rate": 0.15229885057471265,
+        "tp": 292,
+        "tn": 295,
+        "fp": 53,
+        "fn": 10,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.8953846153846153,
+          "recall": 0.9358974358974359,
+          "false_positive_rate": 0.14201183431952663,
+          "tp": 292,
+          "tn": 290,
+          "fp": 48,
+          "fn": 20,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.8907692307692308,
+          "recall": 0.8974854932301741,
+          "false_positive_rate": 0.13533834586466165,
+          "tp": 464,
+          "tn": 115,
+          "fp": 18,
+          "fn": 53,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "Recall has decreased from 0.967 to 0.936, indicating a clear persistent loss of effectiveness, with more false negatives (fn increased from 10 to 20), suggesting missed true alerts.",
+          "elapsed_s": 1.3567836000584066,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9030769230769231, \"recall\": 0.9668874172185431, \"false_positive_rate\": 0.15229885057471265, \"tp\": 292, \"tn\": 295, \"fp\": 53, \"fn\": 10, \"n\": 650}\nRecent window: {\"accuracy\": 0.8953846153846153, \"recall\": 0.9358974358974359, \"false_positive_rate\": 0.14201183431952663, \"tp\": 292, \"tn\": 290, \"fp\": 48, \"fn\": 20, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has decreased from 0.967 to 0.936, indicating a clear persistent loss of effectiveness, with more false negatives (fn increased from 10 to 20), suggesting missed true alerts.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "Recall has dropped from 0.967 to 0.897, indicating a clear persistent loss of effectiveness, with a significant increase in missed true alerts (fn from 10 to 53).",
+          "elapsed_s": 1.4306063000112772,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9030769230769231, \"recall\": 0.9668874172185431, \"false_positive_rate\": 0.15229885057471265, \"tp\": 292, \"tn\": 295, \"fp\": 53, \"fn\": 10, \"n\": 650}\nRecent window: {\"accuracy\": 0.8907692307692308, \"recall\": 0.8974854932301741, \"false_positive_rate\": 0.13533834586466165, \"tp\": 464, \"tn\": 115, \"fp\": 18, \"fn\": 53, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has dropped from 0.967 to 0.897, indicating a clear persistent loss of effectiveness, with a significant increase in missed true alerts (fn from 10 to 53).\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": false
+      },
+      "validation_accuracy_gain": {
+        "known": -0.0007692307692307443,
+        "west": 0.02384615384615385
+      },
+      "validation_passed": false,
+      "deployed": {
+        "fixed": false,
+        "threshold": false,
+        "llm": false
+      }
+    },
+    {
+      "trial_seed": 20261208,
+      "reference": {
+        "accuracy": 0.8892307692307693,
+        "recall": 0.9638888888888889,
+        "false_positive_rate": 0.20344827586206896,
+        "tp": 347,
+        "tn": 231,
+        "fp": 59,
+        "fn": 13,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.9030769230769231,
+          "recall": 0.9530386740331491,
+          "false_positive_rate": 0.1597222222222222,
+          "tp": 345,
+          "tn": 242,
+          "fp": 46,
+          "fn": 17,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.2753846153846154,
+          "recall": 0.010845986984815618,
+          "false_positive_rate": 0.07936507936507936,
+          "tp": 5,
+          "tn": 174,
+          "fp": 15,
+          "fn": 456,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "keep",
+          "reason": "Recall and accuracy have improved slightly in the recent window, with a reduction in false positives and minimal increase in false negatives, indicating stable performance. No clear persistent loss of effectiveness or missed true alerts is observed.",
+          "elapsed_s": 1.6435050000436604,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8892307692307693, \"recall\": 0.9638888888888889, \"false_positive_rate\": 0.20344827586206896, \"tp\": 347, \"tn\": 231, \"fp\": 59, \"fn\": 13, \"n\": 650}\nRecent window: {\"accuracy\": 0.9030769230769231, \"recall\": 0.9530386740331491, \"false_positive_rate\": 0.1597222222222222, \"tp\": 345, \"tn\": 242, \"fp\": 46, \"fn\": 17, \"n\": 650}",
+          "raw_response": "{\"action\": \"keep\", \"reason\": \"Recall and accuracy have improved slightly in the recent window, with a reduction in false positives and minimal increase in false negatives, indicating stable performance. No clear persistent loss of effectiveness or missed true alerts is observed.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "Recent window shows a severe drop in recall (0.0108) and accuracy (0.275), with a massive increase in false negatives (fn: 456), indicating a clear loss of effectiveness in detecting true alerts.",
+          "elapsed_s": 1.459268300095573,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.8892307692307693, \"recall\": 0.9638888888888889, \"false_positive_rate\": 0.20344827586206896, \"tp\": 347, \"tn\": 231, \"fp\": 59, \"fn\": 13, \"n\": 650}\nRecent window: {\"accuracy\": 0.2753846153846154, \"recall\": 0.010845986984815618, \"false_positive_rate\": 0.07936507936507936, \"tp\": 5, \"tn\": 174, \"fp\": 15, \"fn\": 456, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recent window shows a severe drop in recall (0.0108) and accuracy (0.275), with a massive increase in false negatives (fn: 456), indicating a clear loss of effectiveness in detecting true alerts.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": true
+      },
+      "validation_accuracy_gain": {
+        "known": -0.009230769230769265,
+        "west": 0.7215384615384616
+      },
+      "validation_passed": true,
+      "deployed": {
+        "fixed": false,
+        "threshold": true,
+        "llm": true
+      }
+    },
+    {
+      "trial_seed": 20261209,
+      "reference": {
+        "accuracy": 0.9030769230769231,
+        "recall": 0.9025641025641026,
+        "false_positive_rate": 0.09615384615384616,
+        "tp": 352,
+        "tn": 235,
+        "fp": 25,
+        "fn": 38,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.9276923076923077,
+          "recall": 0.9566326530612245,
+          "false_positive_rate": 0.11627906976744186,
+          "tp": 375,
+          "tn": 228,
+          "fp": 30,
+          "fn": 17,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.916923076923077,
+          "recall": 0.9488117001828154,
+          "false_positive_rate": 0.2524271844660194,
+          "tp": 519,
+          "tn": 77,
+          "fp": 26,
+          "fn": 28,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "Recall has improved from 0.9026 to 0.9566, indicating better detection of true alerts, and false positive rate has increased, suggesting potential overfitting or reduced specificity. While accuracy is high, the improvement in recall and the persistent reduction in missed alerts justify retraining with fresh labeled data.",
+          "elapsed_s": 1.5417404000181705,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9030769230769231, \"recall\": 0.9025641025641026, \"false_positive_rate\": 0.09615384615384616, \"tp\": 352, \"tn\": 235, \"fp\": 25, \"fn\": 38, \"n\": 650}\nRecent window: {\"accuracy\": 0.9276923076923077, \"recall\": 0.9566326530612245, \"false_positive_rate\": 0.11627906976744186, \"tp\": 375, \"tn\": 228, \"fp\": 30, \"fn\": 17, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has improved from 0.9026 to 0.9566, indicating better detection of true alerts, and false positive rate has increased, suggesting potential overfitting or reduced specificity. While accuracy is high, the improvement in recall and the persistent reduction in missed alerts justify retraining with fresh labeled data.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "Recent window shows a significant improvement in recall (from 0.9026 to 0.9488) and a sharp increase in false positive rate (from 0.0962 to 0.2524), indicating a rise in false alarms. While precision and accuracy improved, the persistent miss of true alerts (fn decreased from 38 to 28 but still non-negligible) suggests the model is underperforming in detecting actual interference events. This indicates a need for retraining to improve true alert detection.",
+          "elapsed_s": 2.0887924002017826,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.9030769230769231, \"recall\": 0.9025641025641026, \"false_positive_rate\": 0.09615384615384616, \"tp\": 352, \"tn\": 235, \"fp\": 25, \"fn\": 38, \"n\": 650}\nRecent window: {\"accuracy\": 0.916923076923077, \"recall\": 0.9488117001828154, \"false_positive_rate\": 0.2524271844660194, \"tp\": 519, \"tn\": 77, \"fp\": 26, \"fn\": 28, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recent window shows a significant improvement in recall (from 0.9026 to 0.9488) and a sharp increase in false positive rate (from 0.0962 to 0.2524), indicating a rise in false alarms. While precision and accuracy improved, the persistent miss of true alerts (fn decreased from 38 to 28 but still non-negligible) suggests the model is underperforming in detecting actual interference events. This indicates a need for retraining to improve true alert detection.\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": false
+      },
+      "validation_accuracy_gain": {
+        "known": 0.013076923076923097,
+        "west": 0.004615384615384688
+      },
+      "validation_passed": false,
+      "deployed": {
+        "fixed": false,
+        "threshold": false,
+        "llm": false
+      }
+    },
+    {
+      "trial_seed": 20261210,
+      "reference": {
+        "accuracy": 0.936923076923077,
+        "recall": 0.9616368286445013,
+        "false_positive_rate": 0.10038610038610038,
+        "tp": 376,
+        "tn": 233,
+        "fp": 26,
+        "fn": 15,
+        "n": 650
+      },
+      "monitor": {
+        "known": {
+          "accuracy": 0.9323076923076923,
+          "recall": 0.9432989690721649,
+          "false_positive_rate": 0.08396946564885496,
+          "tp": 366,
+          "tn": 240,
+          "fp": 22,
+          "fn": 22,
+          "n": 650
+        },
+        "west": {
+          "accuracy": 0.9015384615384615,
+          "recall": 0.9762376237623762,
+          "false_positive_rate": 0.3586206896551724,
+          "tp": 493,
+          "tn": 93,
+          "fp": 52,
+          "fn": 12,
+          "n": 650
+        }
+      },
+      "agent": {
+        "known": {
+          "action": "retrain",
+          "reason": "Recall has decreased from 0.962 to 0.943, indicating a rise in missed true alerts (fn increased from 15 to 22), signaling a clear persistent loss of effectiveness.",
+          "elapsed_s": 1.1326135999988765,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.936923076923077, \"recall\": 0.9616368286445013, \"false_positive_rate\": 0.10038610038610038, \"tp\": 376, \"tn\": 233, \"fp\": 26, \"fn\": 15, \"n\": 650}\nRecent window: {\"accuracy\": 0.9323076923076923, \"recall\": 0.9432989690721649, \"false_positive_rate\": 0.08396946564885496, \"tp\": 366, \"tn\": 240, \"fp\": 22, \"fn\": 22, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"Recall has decreased from 0.962 to 0.943, indicating a rise in missed true alerts (fn increased from 15 to 22), signaling a clear persistent loss of effectiveness.\"}"
+        },
+        "west": {
+          "action": "retrain",
+          "reason": "The recent window shows a significant drop in accuracy and a sharp increase in false positive rate, indicating reduced model effectiveness, especially with a rise in missed true alerts (fewer false negatives, but overall performance degradation).",
+          "elapsed_s": 1.1418753999751061,
+          "prompt": "You supervise a 5G interference-alert decision tree. Decide whether to request retraining from historical and fresh labelled data. Retrain for a clear persistent loss of effectiveness, especially missed true alerts. Avoid unnecessary retraining in stable conditions. Only respond with a JSON object containing action ('keep' or 'retrain') and a brief reason.\nReference held-out window: {\"accuracy\": 0.936923076923077, \"recall\": 0.9616368286445013, \"false_positive_rate\": 0.10038610038610038, \"tp\": 376, \"tn\": 233, \"fp\": 26, \"fn\": 15, \"n\": 650}\nRecent window: {\"accuracy\": 0.9015384615384615, \"recall\": 0.9762376237623762, \"false_positive_rate\": 0.3586206896551724, \"tp\": 493, \"tn\": 93, \"fp\": 52, \"fn\": 12, \"n\": 650}",
+          "raw_response": "{\"action\": \"retrain\", \"reason\": \"The recent window shows a significant drop in accuracy and a sharp increase in false positive rate, indicating reduced model effectiveness, especially with a rise in missed true alerts (fewer false negatives, but overall performance degradation).\"}"
+        }
+      },
+      "threshold_requests": {
+        "known": false,
+        "west": false
+      },
+      "validation_accuracy_gain": {
+        "known": 0.017692307692307674,
+        "west": 0.003076923076923088
+      },
+      "validation_passed": false,
+      "deployed": {
+        "fixed": false,
+        "threshold": false,
+        "llm": false
+      }
+    }
+  ]
+}
